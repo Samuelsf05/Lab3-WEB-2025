@@ -1,0 +1,3 @@
+# Labo 3:
+## ¿Hay cambios en la visualización del sitio web? Porqué se e ¿Puedo diseñar toda mi web usando GRID? Porqué se dan estos cambios entre tan pocas líneas de diseño CSS.
+- Sí, se puede diseñar toda una pagina web con Grids, ya que permite organizar la estructura en filas y columnas de forma sencilla y flexible. Los cambios se logran con pocas líneas porque el grid controla el layout desde el contenedor principal, sin necesidad de código repetitivo. Además, facilita reordenar elementos sin modificar el HTML.
